@@ -18,4 +18,4 @@ Both versions cover education, research overview and plan, publications, project
 [Download English CV (PDF)]({{ base_path }}/files/guangrui-fan-cv-en.pdf){: .btn .btn--primary}
 [Download Chinese CV (PDF)]({{ base_path }}/files/guangrui-fan-cv-cn.pdf){: .btn .btn--primary}
 
-The PDFs were last updated in November 2026 and do not yet include the two CHI 2027 papers or the Shanxi provincial award. The [publication list](/publications/) is updated as new papers appear.
+The PDFs were last updated in December 2026. The [publication list](/publications/) is updated as new papers appear.
