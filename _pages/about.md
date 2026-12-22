@@ -15,12 +15,12 @@ I have been a lecturer in the School of Computer Science and Technology at Taiyu
 
 I study **how people and teams can work with AI without losing the ability to verify its output, make their own decisions, or recover when it fails**. I combine empirical human–computer interaction (HCI) with machine learning methods that help measure and control risk under imperfect feedback.
 
-I am first or corresponding author on 23 papers, including <strong class="hl">12 CCF A papers</strong> at CHI (×3), CSCW, UbiComp, ICML, ACL, AAAI, IJCAI, WWW, FSE, and ACM TOIS.
+I am first or corresponding author on 25 papers, including <strong class="hl">14 CCF A papers</strong> at CHI (×5), CSCW, UbiComp, ICML, ACL, AAAI, IJCAI, WWW, FSE, and ACM TOIS.
 </div>
 
 <ul class="glance" aria-label="Research at a glance">
-  <li class="glance__feature"><span class="glance__value">12</span><span class="glance__label">CCF A papers as first or corresponding author</span></li>
-  <li><span class="glance__value">23</span><span class="glance__label">papers as first or corresponding author</span></li>
+  <li class="glance__feature"><span class="glance__value">14</span><span class="glance__label">CCF A papers as first or corresponding author</span></li>
+  <li><span class="glance__value">25</span><span class="glance__label">papers as first or corresponding author</span></li>
   <li><span class="glance__value">CHI 2026</span><span class="glance__label">Honorable Mention Award</span></li>
   <li><span class="glance__value">2</span><span class="glance__label">ESI Highly Cited Papers</span></li>
   <li><span class="glance__value">417</span><span class="glance__label">Google Scholar citations</span></li>
@@ -31,6 +31,7 @@ I am first or corresponding author on 23 papers, including <strong class="hl">12
 ## News
 
 <div class="news">
+  <p class="news__item"><span class="news__date">2026-12</span> Two papers accepted by <strong>CHI 2027</strong>, both forthcoming: <a href="/publication/2027-chi-absent-people-inferences">“I Uploaded Our Chat”</a> and <a href="/publication/2027-chi-repository-instructions">Maintaining Repository Instructions for AI Coding Agents</a>.</p>
   <p class="news__item"><span class="news__date">2026-10</span> <a href="/publication/2026-emnlp-fairsynth">FairSynth</a> was published in <strong>Findings of EMNLP 2026</strong>.</p>
   <p class="news__item"><span class="news__date">2026-09</span> <a href="/publication/2027-cscw-continuity-work">When AI Breaks Down</a> was accepted for <strong>CSCW 2027</strong> and is forthcoming.</p>
   <p class="news__item"><span class="news__date">2026-09</span> <a href="/publication/2027-ubicomp-wearable-wellness-scores">When the Score Speaks First</a> was accepted for <strong>UbiComp/ISWC 2027</strong> and is forthcoming.</p>
@@ -99,6 +100,7 @@ I welcome collaboration on human-AI interaction, AI-assisted programming and edu
 <ul class="honors">
   <li><span class="honors__kind">Research</span> <strong>ACM CHI 2026 Honorable Mention Award</strong> for <a href="/publication/2026-chi-verification-load">When Help Hurts</a></li>
   <li><span class="honors__kind">Research</span> <strong>Two ESI Highly Cited Papers</strong> in the <em>International Journal of STEM Education</em></li>
+  <li><span class="honors__kind">Research</span> <strong>Second Prize, Shanxi Provincial Science and Technology Progress Award</strong> (5th of 8 contributors), for key technologies and applications of network-wide sensing, traffic situation inference, and intelligent early warning on complex expressway networks</li>
   <li><span class="honors__kind">Teaching</span> <strong>First Prize</strong>, Taiyuan University of Science and Technology Faculty Teaching Innovation Competition</li>
   <li><span class="honors__kind">Teaching</span> <strong>Third Prize</strong>, Shanxi Provincial University Teaching Innovation Competition</li>
   <li><span class="honors__kind">Teaching</span> <strong>First Prize Paper and Best Presentation Award</strong>, 9th China Computer Practice Education Conference (CPEC 2025)</li>

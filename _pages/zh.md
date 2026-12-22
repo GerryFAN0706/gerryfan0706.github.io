@@ -13,13 +13,13 @@ body_class: page--home page--zh
 
 我于 2018 年 6 月起任太原科技大学计算机科学与技术学院讲师，获马来亚大学计算机科学博士学位。我的研究关注一个问题：**在使用人工智能时，个人和团队如何保有独立判断、验证结果和应对故障的能力？** 我结合人机交互实验、质性研究与机器学习方法，研究真实使用场景中的协作与风险。
 
-以第一或通讯作者发表及录用论文 23 篇，其中 <strong class="hl">CCF A 类论文 12 篇</strong>，涵盖 CHI（3 篇）、CSCW、UbiComp、ICML、ACL、AAAI、IJCAI、WWW、FSE 与 ACM TOIS。
+以第一或通讯作者发表及录用论文 25 篇，其中 <strong class="hl">CCF A 类论文 14 篇</strong>，涵盖 CHI（5 篇）、CSCW、UbiComp、ICML、ACL、AAAI、IJCAI、WWW、FSE 与 ACM TOIS。
 
 ## 成果概览
 
 <ul class="glance" aria-label="成果概览">
-  <li class="glance__feature"><span class="glance__value">12 篇</span><span class="glance__label">CCF A 类（会议 11 篇、ACM TOIS 1 篇）</span></li>
-  <li><span class="glance__value">23 篇</span><span class="glance__label">第一/通讯作者论文</span></li>
+  <li class="glance__feature"><span class="glance__value">14 篇</span><span class="glance__label">CCF A 类（会议 13 篇、ACM TOIS 1 篇）</span></li>
+  <li><span class="glance__value">25 篇</span><span class="glance__label">第一/通讯作者论文</span></li>
   <li><span class="glance__value">5 篇</span><span class="glance__label">中科院 1 区 Top 期刊</span></li>
   <li><span class="glance__value">2 篇</span><span class="glance__label">ESI 高被引论文</span></li>
   <li><span class="glance__value">417 次</span><span class="glance__label">Google Scholar 总被引</span></li>
@@ -64,6 +64,7 @@ body_class: page--home page--zh
 ## 荣誉与奖励
 
 - **ACM CHI 2026 Honorable Mention Award**（最佳论文提名）：[When Help Hurts](/publication/2026-chi-verification-load)。
+- **山西省科学技术进步奖二等奖**（排名 5/8）：高速公路复杂路网全域感知、态势推演与智能预警关键技术及应用。
 - **ESI 高被引论文 2 篇**，均发表于 *International Journal of STEM Education*。
 - **太原科技大学教师教学创新大赛一等奖**；**山西省高校教师教学创新大赛三等奖**。
 - **一等奖论文与最佳报告奖**，第九届中国计算机实践教育学术会议（CPEC 2025）。

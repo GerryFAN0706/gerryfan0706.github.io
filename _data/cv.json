@@ -5,7 +5,7 @@
     "email": "gerryfan2022@gmail.com",
     "phone": "+86 13387574446",
     "website": "https://gerryfan0706.github.io",
-    "summary": "Lecturer at Taiyuan University of Science and Technology with a Ph.D. in Computer Science from Universiti Malaya. My research focuses on Human-AI Interaction, Social Computing, and Trustworthy LLM Evaluation. My current CV lists 23 published or accepted conference and journal papers as first or corresponding author, including 12 CCF-A papers and 5 CAS Zone 1 Top journal papers.",
+    "summary": "Lecturer at Taiyuan University of Science and Technology with a Ph.D. in Computer Science from Universiti Malaya. My research focuses on Human-AI Interaction, Social Computing, and Trustworthy LLM Evaluation. I have 25 published or accepted conference and journal papers as first or corresponding author, including 14 CCF-A papers and 5 CAS Zone 1 Top journal papers.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -105,6 +105,20 @@
   ],
   "references": [],
   "publications": [
+    {
+      "name": "“I Uploaded Our Chat”: AI Inferences About Absent People in Close Relationships",
+      "publisher": "CHI 2027",
+      "releaseDate": "2027",
+      "website": "https://gerryfan0706.github.io/publication/2027-chi-absent-people-inferences",
+      "summary": "Accepted; forthcoming. CCF A. Guangrui Fan is the corresponding author."
+    },
+    {
+      "name": "Maintaining Repository Instructions for AI Coding Agents: Attention, Ownership, and Repair",
+      "publisher": "CHI 2027",
+      "releaseDate": "2027",
+      "website": "https://gerryfan0706.github.io/publication/2027-chi-repository-instructions",
+      "summary": "Accepted; forthcoming. CCF A. Guangrui Fan is the first and corresponding author."
+    },
     {
       "name": "When the Score Speaks First: Negotiating the Authority of Wearable Wellness Scores in Everyday Life",
       "publisher": "ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp/ISWC 2027)",
